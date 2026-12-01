@@ -1,0 +1,19 @@
+# Raw source clips, zips, and reference renders (exceeds GitHub 100 MB limit / unused by live site)
+*.zip
+*.zip.zip
+clip1frame.zip/
+clip2frame.zip/
+clip3frame.zip/
+flowclipframe.zip/
+flow clip.mp4
+car image.png
+E1.png
+E2.png
+K1.png
+K2.png
+K3.png
+K4.png
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
